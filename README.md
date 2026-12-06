@@ -383,6 +383,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | Tool | Description |
 | --- | --- |
 | [DOMPurify](https://github.com/cure53/DOMPurify) | XSS sanitizer for HTML/DOM (defensive). |
+| [BrowserBox](https://browserbox.io/go/int-awesome-cyber-ai-arsenal?to=evaluate) | Commercial self-hosted remote browser isolation (RBI) platform that runs untrusted web sessions off-endpoint with DLP clipboard and transfer policies. |
 
 ### Adversary Emulation / Purple Team
 
