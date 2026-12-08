@@ -438,6 +438,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [Vigil](https://github.com/deadbits/vigil-llm) | Detect prompt injections, jailbreaks & risky inputs. |
 | [Giskard](https://github.com/Giskard-AI/giskard) | Test & scan ML/LLM models for vulnerabilities & bias. |
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Scans AI plugin packages and applies local approval gates to supported coding-agent actions before execution. |
+| [shipvet](https://github.com/bradley0710/shipvet) | Zero-dependency local-first CLI, GitHub Action, and 10-tool read-only MCP server (MIT core + optional paid Pro tier) running offline static checks on AI-generated code, invisible BiDi prompt injections, MCP configs, IaC, OpenAPI specs, copyleft licenses, and 7-ecosystem typosquatting, plus optional online registry checks for hallucinated packages. |
 
 ### Uncensored / Local Models
 
