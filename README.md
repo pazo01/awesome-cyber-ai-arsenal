@@ -356,6 +356,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | --- | --- |
 | [trivy](https://github.com/aquasecurity/trivy) | All-in-one scanner for containers, IaC, deps & secrets. |
 | [osv-scanner](https://github.com/google/osv-scanner) | Match dependencies against the OSV vulnerability DB (Google). |
+| [Scavenger Security Labs](https://api.leanupjs.org) | Hosted Remote MCP (`https://api.leanupjs.org/mcp`) with 6 pay-per-call Base USDC x402 security audit tools (`package_supply_chain_check` $0.01, `url_safety_check` $0.01, `wallet_risk_check` $0.02, `evm_hook_check` $0.02, `evm_token_check` $0.03, `solana_rug_check` $0.05). |
 
 ### Secrets Detection
 
