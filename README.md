@@ -413,6 +413,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [Anthropic-cybersecurity-skills](https://github.com/mukul975/anthropic-cybersecurity-skills) | Cybersecurity skills for Claude and other AI agents. | 
 | [REA](https://github.com/morluto/rea) | MCP server that lets AI agents reverse-engineer binaries, apps, and runtime behavior locally. |
 | [RedAmon](https://github.com/samugit83/redamon) | Self-hosted AI pentest framework that maps the attack surface into a graph, exploits from a Kali sandbox behind human approval gates, and opens fix pull requests. |
+| [buglight](https://github.com/SpectreHQ-sec/buglight) | Local, pip-installable workbench where a planner/worker loop hunts over an MCP toolset, with a live map, scope-gated egress, and evidence-backed findings scored from a CVSS vector. |
 
 
 ### LLM Red Teaming & Vulnerability Scanning
