@@ -428,6 +428,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [API Relay Audit](https://github.com/toby-bridges/api-relay-audit) | Local CLI probing third-party LLM relays for prompt-injection signals, package-command text changes, error leakage and Anthropic SSE anomalies. |
 | [Garak probes / MITRE ATLAS](https://atlas.mitre.org/) | Adversarial-threat landscape for AI systems. |
 | [Claude-bughunter](https://github.com/elementalsouls/Claude-BugHunter/tree/main) | Red-Team skills for Claude and other AI agents to perform in Bug Bounty |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static scanner for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits. |
 
 ### LLM Defense / Guardrails
 
@@ -438,6 +439,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [Vigil](https://github.com/deadbits/vigil-llm) | Detect prompt injections, jailbreaks & risky inputs. |
 | [Giskard](https://github.com/Giskard-AI/giskard) | Test & scan ML/LLM models for vulnerabilities & bias. |
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Scans AI plugin packages and applies local approval gates to supported coding-agent actions before execution. |
+| [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated sandbox, records the network destinations it reaches and drafts a least-privilege OpenShell network policy from that evidence. |
 
 ### Uncensored / Local Models
 
