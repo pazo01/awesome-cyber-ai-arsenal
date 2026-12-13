@@ -489,6 +489,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [BrixHub](https://brixhub.cc/) | Search engine for finding public information quickly.|
 | [PimEyes](https://pimeyes.com/en) | Face Search And Reverse Image Search Engine. |
 | [seeKnow](https://see-know.ru/) | Powerful OSINT tool for searching breach data and online information. |
+| [UserSearch](https://usersearch.com/) | Username, email and phone research with premium data sources in one platform; some username searches need no account, while full access requires an account and premium data is paid. |
 
 
 
