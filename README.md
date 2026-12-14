@@ -438,6 +438,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [Vigil](https://github.com/deadbits/vigil-llm) | Detect prompt injections, jailbreaks & risky inputs. |
 | [Giskard](https://github.com/Giskard-AI/giskard) | Test & scan ML/LLM models for vulnerabilities & bias. |
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Scans AI plugin packages and applies local approval gates to supported coding-agent actions before execution. |
+| [Webin LLM Guardrail Firewall](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html) | Deterministic edge firewall and zero-signup playground that detects prompt injection, invisible Unicode Tag (U+E0000) payloads, 38+ secrets/PII, SSRF URLs, and unsafe SQL over REST and MCP. |
 
 ### Uncensored / Local Models
 
