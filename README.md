@@ -111,6 +111,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [csprecon](https://github.com/edoardottt/csprecon) | Discover domains from Content-Security-Policy headers. |
 | [favirecon](https://github.com/edoardottt/favirecon) | Fingerprint tech via favicon hashes. |
 | [CloudFox](https://github.com/BishopFox/cloudfox) | Cloud enumeration and attack-path discovery tool. |
+| [NetAPI](https://netapi.com/datasets-all-domains/) | Daily per-TLD domain lists with IP, nameservers, registrar and WHOIS dates, plus newly registered and deleted domains. |
 
 ### Port Scanning & Network
 
