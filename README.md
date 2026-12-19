@@ -220,6 +220,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | --- | --- |
 | [dalfox](https://github.com/hahwul/dalfox) | Fast, powerful XSS scanner & param analyzer. |
 | [XSStrike](https://github.com/s0md3v/XSStrike) | Advanced XSS detection with payload generation. |
+| [es-chromium](https://eyalsec.com/tools/es-chromium) | Online DOM XSS scanner that shows where URL data reaches HTML or script. |
 | [xsser](https://github.com/epsylon/xsser) | Automated framework to detect & exploit XSS. |
 | [xsssniper](https://github.com/gbrindisi/xsssniper) | Automatic XSS discovery tool. |
 | [XssPy](https://github.com/faizann24/XssPy) | Python XSS scanner that walks subdomains & params. |
