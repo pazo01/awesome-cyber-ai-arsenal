@@ -377,6 +377,8 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | --- | --- |
 | [testssl.sh](https://github.com/drwetter/testssl.sh) | Check a server's TLS/SSL config, ciphers & flaws. |
 | [DeepViolet](https://github.com/spoofzu/DeepViolet) | TLS/SSL scanning API & tool (Java). |
+| [HackerMe](https://hackerme.ai/) | Free online website security scanner that checks HTTP headers, TLS/SSL and other external configuration issues, with plain-English fix steps. |
+
 
 ### Hardening / Sanitization
 
