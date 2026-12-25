@@ -438,6 +438,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [Vigil](https://github.com/deadbits/vigil-llm) | Detect prompt injections, jailbreaks & risky inputs. |
 | [Giskard](https://github.com/Giskard-AI/giskard) | Test & scan ML/LLM models for vulnerabilities & bias. |
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Scans AI plugin packages and applies local approval gates to supported coding-agent actions before execution. |
+| [AgentVault](https://github.com/ofraMesseJ/AgentVault) | Local-first Python AI agent containment runtime with Docker sandboxing, human approval gates, and 9 native tools. |
 
 ### Uncensored / Local Models
 
