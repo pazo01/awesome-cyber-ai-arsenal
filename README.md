@@ -428,6 +428,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [API Relay Audit](https://github.com/toby-bridges/api-relay-audit) | Local CLI probing third-party LLM relays for prompt-injection signals, package-command text changes, error leakage and Anthropic SSE anomalies. |
 | [Garak probes / MITRE ATLAS](https://atlas.mitre.org/) | Adversarial-threat landscape for AI systems. |
 | [Claude-bughunter](https://github.com/elementalsouls/Claude-BugHunter/tree/main) | Red-Team skills for Claude and other AI agents to perform in Bug Bounty |
+| [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) | Static, zero-config security scanner for MCP servers: detects prompt injection, tool poisoning, secret exfiltration and over-broad permissions. |
 
 ### LLM Defense / Guardrails
 
