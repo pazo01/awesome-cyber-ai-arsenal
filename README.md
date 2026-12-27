@@ -199,6 +199,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | [Aghast](https://github.com/owasp-aghast/aghast) | OWASP scanner for common web issues. | 
 | [Caido](https://github.com/caido/caido/tree/main) | A web security platform for auditing and testing web applications efficiently. |
 | [PlayWright](https://github.com/microsoft/playwright) | A framework for automating and testing web applications across all major browsers. |  
+| [Lonkero](https://login.bountyy.fi/) | Paid SaaS that maps attack surface and scans for known-exploited vulnerabilities. |
 
 
 ### Injection — SQL / NoSQL / Command / SSTI / LFI 
