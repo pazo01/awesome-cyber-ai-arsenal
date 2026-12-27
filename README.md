@@ -356,6 +356,7 @@ Everything is split into **🔴 Offensive (Red Team)**, **🔵 Defensive (Blue T
 | --- | --- |
 | [trivy](https://github.com/aquasecurity/trivy) | All-in-one scanner for containers, IaC, deps & secrets. |
 | [osv-scanner](https://github.com/google/osv-scanner) | Match dependencies against the OSV vulnerability DB (Google). |
+| [dependency-radar](https://github.com/phil-on1407/dependency-radar) | Local-first SCA for npm and Cargo: traces each vulnerable dependency copy back to the direct dependency you control. |
 
 ### Secrets Detection
 
